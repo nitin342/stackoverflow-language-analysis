@@ -2,11 +2,6 @@
 
 Analysis of programming language co-usage patterns on Stack Overflow using frequent itemset mining, topic modeling, graph analysis, and visualization.
 
-## Authors
-
-- Nitin Gupta — ngupta@uvic.ca
-- Bachan Ghimire — V00996378
-
 ## Project Structure
 
 ```
