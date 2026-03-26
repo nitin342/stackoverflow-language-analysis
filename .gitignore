@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw SO data dumps (too large for git)
+raw_data/posts.csv
+raw_data/poststags.csv
+raw_data/users.csv
+
+# Generated output CSVs (reproduced by running scripts)
+output/*.csv
+
+# Report lives in its own Overleaf git remote
+report/
+
+# Claude context files
+CLAUDE.md
+
+# OS
+.DS_Store
